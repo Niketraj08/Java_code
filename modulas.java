@@ -5,3 +5,5 @@ public class modulas {
         System.out.println(b);
     }
 }
+
+// java code to demonstrate the use of parameters in a method
